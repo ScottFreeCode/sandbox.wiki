@@ -1,0 +1,1 @@
+Hello, world. This is supposed to be a wiki or something. Mostly I want to see how the desktop client interacts with it.
